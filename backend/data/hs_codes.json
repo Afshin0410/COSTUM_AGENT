@@ -1,0 +1,345 @@
+[
+  {
+    "code": "0201.10",
+    "chapter": 2,
+    "section": "I",
+    "description": "Carcasses and half-carcasses of bovine animals, fresh or chilled",
+    "keywords": ["beef", "bovine", "meat", "carcass", "fresh", "chilled", "cattle"]
+  },
+  {
+    "code": "0901.11",
+    "chapter": 9,
+    "section": "II",
+    "description": "Coffee, not roasted, not decaffeinated",
+    "keywords": ["coffee", "green coffee", "beans", "raw", "unroasted"]
+  },
+  {
+    "code": "1001.19",
+    "chapter": 10,
+    "section": "II",
+    "description": "Durum wheat, other than seed",
+    "keywords": ["wheat", "durum", "grain", "cereal"]
+  },
+  {
+    "code": "2204.21",
+    "chapter": 22,
+    "section": "IV",
+    "description": "Wine of fresh grapes in containers holding 2 litres or less",
+    "keywords": ["wine", "grape", "bottle", "alcohol", "beverage"]
+  },
+  {
+    "code": "2710.12",
+    "chapter": 27,
+    "section": "V",
+    "description": "Light oils and preparations of petroleum",
+    "keywords": ["petroleum", "oil", "gasoline", "fuel", "light oil", "petrol"]
+  },
+  {
+    "code": "2933.71",
+    "chapter": 29,
+    "section": "VI",
+    "description": "Caprolactam and its derivatives",
+    "keywords": ["caprolactam", "chemical", "compound", "organic", "nylon precursor"]
+  },
+  {
+    "code": "3004.90",
+    "chapter": 30,
+    "section": "VI",
+    "description": "Medicaments consisting of mixed or unmixed products for therapeutic use, put up in dosage form",
+    "keywords": ["medicine", "pharmaceutical", "drug", "tablet", "capsule", "medicament", "therapeutic"]
+  },
+  {
+    "code": "3204.17",
+    "chapter": 32,
+    "section": "VI",
+    "description": "Synthetic organic pigments and preparations based thereon",
+    "keywords": ["pigment", "dye", "color", "synthetic", "organic pigment", "paint additive"]
+  },
+  {
+    "code": "3808.91",
+    "chapter": 38,
+    "section": "VI",
+    "description": "Insecticides, put up for retail sale",
+    "keywords": ["insecticide", "pesticide", "bug spray", "pest control", "retail"]
+  },
+  {
+    "code": "3926.90",
+    "chapter": 39,
+    "section": "VII",
+    "description": "Other articles of plastics and articles of other materials",
+    "keywords": ["plastic", "polymer", "plastic parts", "plastic goods", "PVC", "polyethylene"]
+  },
+  {
+    "code": "4011.10",
+    "chapter": 40,
+    "section": "VII",
+    "description": "New pneumatic tyres, of rubber, of a kind used on motor cars",
+    "keywords": ["tyre", "tire", "rubber", "pneumatic", "car tire", "vehicle tire"]
+  },
+  {
+    "code": "4403.11",
+    "chapter": 44,
+    "section": "IX",
+    "description": "Wood in the rough, treated with paint, stains, creosote or other preservatives, coniferous",
+    "keywords": ["wood", "timber", "lumber", "log", "coniferous", "pine", "rough wood"]
+  },
+  {
+    "code": "4802.55",
+    "chapter": 48,
+    "section": "X",
+    "description": "Paper and paperboard, uncoated, weighing 40-150 g/m²",
+    "keywords": ["paper", "paperboard", "sheet", "printing paper", "writing paper", "uncoated"]
+  },
+  {
+    "code": "5205.11",
+    "chapter": 52,
+    "section": "XI",
+    "description": "Cotton yarn, single, of uncombed fibres, measuring 714.29 dtex or more",
+    "keywords": ["cotton", "yarn", "thread", "textile", "fiber", "fabric", "uncombed"]
+  },
+  {
+    "code": "5407.61",
+    "chapter": 54,
+    "section": "XI",
+    "description": "Woven fabrics of synthetic filament yarn, containing 85% or more of non-textured polyester filaments",
+    "keywords": ["polyester", "fabric", "woven", "synthetic", "textile", "filament"]
+  },
+  {
+    "code": "6109.10",
+    "chapter": 61,
+    "section": "XI",
+    "description": "T-shirts, singlets and other vests, of cotton, knitted or crocheted",
+    "keywords": ["t-shirt", "shirt", "vest", "cotton", "knitted", "apparel", "clothing", "garment"]
+  },
+  {
+    "code": "6204.62",
+    "chapter": 62,
+    "section": "XI",
+    "description": "Women's or girls' trousers, bib and brace overalls, breeches and shorts of cotton",
+    "keywords": ["trousers", "pants", "shorts", "women", "cotton", "clothing", "apparel"]
+  },
+  {
+    "code": "6402.99",
+    "chapter": 64,
+    "section": "XII",
+    "description": "Other footwear with outer soles and uppers of rubber or plastics",
+    "keywords": ["shoes", "footwear", "boots", "rubber", "plastic", "sneakers"]
+  },
+  {
+    "code": "6911.10",
+    "chapter": 69,
+    "section": "XIII",
+    "description": "Tableware and kitchenware of porcelain or china",
+    "keywords": ["porcelain", "china", "ceramic", "tableware", "plate", "cup", "kitchenware"]
+  },
+  {
+    "code": "7013.28",
+    "chapter": 70,
+    "section": "XIII",
+    "description": "Drinking glasses, other than of glass-ceramics, of lead crystal",
+    "keywords": ["glass", "crystal", "drinking glass", "glassware", "lead crystal"]
+  },
+  {
+    "code": "7106.91",
+    "chapter": 71,
+    "section": "XIV",
+    "description": "Silver, unwrought or in semi-manufactured forms",
+    "keywords": ["silver", "precious metal", "unwrought", "bullion", "semi-manufactured"]
+  },
+  {
+    "code": "7108.13",
+    "chapter": 71,
+    "section": "XIV",
+    "description": "Gold, in semi-manufactured forms, for non-monetary purposes",
+    "keywords": ["gold", "precious metal", "semi-manufactured", "bullion", "jewelry gold"]
+  },
+  {
+    "code": "7208.51",
+    "chapter": 72,
+    "section": "XV",
+    "description": "Flat-rolled products of iron or non-alloy steel, of a width of 600mm or more, not clad",
+    "keywords": ["steel", "iron", "flat-rolled", "steel sheet", "metal sheet", "coil"]
+  },
+  {
+    "code": "7210.49",
+    "chapter": 72,
+    "section": "XV",
+    "description": "Flat-rolled products of iron, zinc-coated (galvanized)",
+    "keywords": ["galvanized", "zinc-coated", "steel", "iron", "galvanized steel"]
+  },
+  {
+    "code": "7304.31",
+    "chapter": 73,
+    "section": "XV",
+    "description": "Tubes, pipes and hollow profiles of iron or steel, cold-drawn or cold-rolled",
+    "keywords": ["pipe", "tube", "hollow", "steel pipe", "iron pipe", "cold-drawn"]
+  },
+  {
+    "code": "7318.15",
+    "chapter": 73,
+    "section": "XV",
+    "description": "Bolts, screws, and similar threaded fasteners of iron or steel",
+    "keywords": ["bolt", "screw", "fastener", "nut", "stainless steel", "iron", "threaded"]
+  },
+  {
+    "code": "7326.90",
+    "chapter": 73,
+    "section": "XV",
+    "description": "Other articles of iron or steel",
+    "keywords": ["iron article", "steel article", "metal parts", "steel parts", "hardware"]
+  },
+  {
+    "code": "7604.29",
+    "chapter": 76,
+    "section": "XV",
+    "description": "Bars, rods and profiles of aluminium alloys",
+    "keywords": ["aluminum", "aluminium", "bar", "rod", "profile", "alloy", "extrusion"]
+  },
+  {
+    "code": "8414.80",
+    "chapter": 84,
+    "section": "XVI",
+    "description": "Air or vacuum pumps, air or other gas compressors and fans",
+    "keywords": ["pump", "compressor", "fan", "vacuum", "air pump", "blower"]
+  },
+  {
+    "code": "8421.21",
+    "chapter": 84,
+    "section": "XVI",
+    "description": "Filtering or purifying machinery for water",
+    "keywords": ["water filter", "purifier", "filtration", "water treatment", "reverse osmosis"]
+  },
+  {
+    "code": "8443.32",
+    "chapter": 84,
+    "section": "XVI",
+    "description": "Printers, copying machines and facsimile machines capable of connecting to a computer",
+    "keywords": ["printer", "copier", "fax", "printing machine", "office equipment"]
+  },
+  {
+    "code": "8471.30",
+    "chapter": 84,
+    "section": "XVI",
+    "description": "Portable automatic data-processing machines, weighing not more than 10 kg",
+    "keywords": ["laptop", "notebook", "computer", "portable", "data processing"]
+  },
+  {
+    "code": "8471.49",
+    "chapter": 84,
+    "section": "XVI",
+    "description": "Other automatic data-processing machines, presented in the form of systems",
+    "keywords": ["desktop", "server", "computer system", "workstation", "data processing"]
+  },
+  {
+    "code": "8504.40",
+    "chapter": 85,
+    "section": "XVI",
+    "description": "Static converters (power supplies, rectifiers, inverters)",
+    "keywords": ["power supply", "converter", "inverter", "rectifier", "adapter", "charger"]
+  },
+  {
+    "code": "8517.12",
+    "chapter": 85,
+    "section": "XVI",
+    "description": "Telephones for cellular networks or for other wireless networks",
+    "keywords": ["phone", "mobile", "cellular", "smartphone", "handset", "wireless"]
+  },
+  {
+    "code": "8517.62",
+    "chapter": 85,
+    "section": "XVI",
+    "description": "Machines for the reception, conversion and transmission of data (routers, modems)",
+    "keywords": ["router", "modem", "switch", "network", "networking", "data transmission"]
+  },
+  {
+    "code": "8523.51",
+    "chapter": 85,
+    "section": "XVI",
+    "description": "Solid-state non-volatile data storage devices (USB flash drives, SSDs)",
+    "keywords": ["flash drive", "SSD", "storage", "USB", "memory", "solid state", "hard drive"]
+  },
+  {
+    "code": "8528.72",
+    "chapter": 85,
+    "section": "XVI",
+    "description": "Television receivers, colour, with flat panel screen",
+    "keywords": ["television", "TV", "monitor", "display", "screen", "flat panel", "LED TV"]
+  },
+  {
+    "code": "8541.40",
+    "chapter": 85,
+    "section": "XVI",
+    "description": "Photosensitive semiconductor devices, including photovoltaic cells (solar cells/panels)",
+    "keywords": ["solar panel", "solar cell", "photovoltaic", "semiconductor", "PV"]
+  },
+  {
+    "code": "8703.23",
+    "chapter": 87,
+    "section": "XVII",
+    "description": "Motor cars and other motor vehicles for transport of persons, 1500-3000 cc",
+    "keywords": ["car", "automobile", "vehicle", "sedan", "SUV", "motor car"]
+  },
+  {
+    "code": "8711.20",
+    "chapter": 87,
+    "section": "XVII",
+    "description": "Motorcycles with reciprocating piston engine 50-250 cc",
+    "keywords": ["motorcycle", "motorbike", "scooter", "bike", "two-wheeler"]
+  },
+  {
+    "code": "8712.00",
+    "chapter": 87,
+    "section": "XVII",
+    "description": "Bicycles and other cycles, not motorized",
+    "keywords": ["bicycle", "cycle", "bike", "pedal", "non-motorized"]
+  },
+  {
+    "code": "9003.11",
+    "chapter": 90,
+    "section": "XVIII",
+    "description": "Frames and mountings for spectacles, goggles or the like, of plastics",
+    "keywords": ["glasses", "spectacles", "eyewear", "frames", "goggles", "optical"]
+  },
+  {
+    "code": "9018.90",
+    "chapter": 90,
+    "section": "XVIII",
+    "description": "Instruments and appliances used in medical, surgical, dental or veterinary sciences",
+    "keywords": ["medical device", "surgical instrument", "dental", "medical equipment", "healthcare"]
+  },
+  {
+    "code": "9401.61",
+    "chapter": 94,
+    "section": "XX",
+    "description": "Seats with wooden frames, upholstered",
+    "keywords": ["chair", "seat", "furniture", "wooden", "upholstered", "sofa"]
+  },
+  {
+    "code": "9403.60",
+    "chapter": 94,
+    "section": "XX",
+    "description": "Other wooden furniture",
+    "keywords": ["furniture", "table", "desk", "cabinet", "shelf", "wooden furniture", "bookcase"]
+  },
+  {
+    "code": "9503.00",
+    "chapter": 95,
+    "section": "XX",
+    "description": "Tricycles, scooters, pedal cars, and similar wheeled toys; dolls; other toys; puzzles",
+    "keywords": ["toy", "doll", "puzzle", "game", "children", "plaything"]
+  },
+  {
+    "code": "9506.62",
+    "chapter": 95,
+    "section": "XX",
+    "description": "Inflatable balls for sports",
+    "keywords": ["ball", "sports ball", "football", "soccer", "basketball", "inflatable"]
+  },
+  {
+    "code": "9613.10",
+    "chapter": 96,
+    "section": "XX",
+    "description": "Pocket lighters, gas fuelled, non-refillable",
+    "keywords": ["lighter", "gas lighter", "pocket lighter", "disposable lighter"]
+  }
+]

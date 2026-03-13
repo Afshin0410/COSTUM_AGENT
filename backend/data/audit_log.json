@@ -1,0 +1,3292 @@
+[
+  {
+    "id": "22ff29bb-671",
+    "timestamp": "2026-03-12T15:29:11.760909+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Bavaria Precision Engineering GmbH",
+        "AutoParts Global Ltd.",
+        "Shanghai Electronics Manufacturing Co., Ltd.",
+        "TechWorld Distribution Inc."
+      ],
+      "destination": "GB",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "13fae29c-7f5",
+    "timestamp": "2026-03-12T15:25:46.209239+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "a39d77f4-a82",
+    "timestamp": "2026-03-12T15:25:46.195525+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "53096b40-178",
+    "timestamp": "2026-03-12T15:25:46.185130+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "92eb4939-477",
+    "timestamp": "2026-03-12T15:25:46.176813+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "04057a55-337",
+    "timestamp": "2026-03-12T15:25:46.165916+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "318c9e75-7c8",
+    "timestamp": "2026-03-12T15:25:46.153053+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "7ee492a0-cbe",
+    "timestamp": "2026-03-12T15:25:16.392084+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00888",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "021a4a73-fb4",
+    "timestamp": "2026-03-12T15:25:16.380693+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "2 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00756",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "f33f9e96-bc8",
+    "timestamp": "2026-03-12T15:24:42.992578+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "2 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00756",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "1120caea-c3b",
+    "timestamp": "2026-03-12T15:24:42.983747+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00756",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "0c235dd1-b9b",
+    "timestamp": "2026-03-12T15:19:23.252957+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00888",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "ca2822ce-983",
+    "timestamp": "2026-03-12T15:18:23.859015+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00888",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "74fecf7b-55b",
+    "timestamp": "2026-03-12T15:15:44.730153+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "fca7d243-fab",
+    "timestamp": "2026-03-12T15:15:44.723774+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "8755c900-9a4",
+    "timestamp": "2026-03-12T15:15:44.717770+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "3de29bcc-cb8",
+    "timestamp": "2026-03-12T15:15:37.403441+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Shanghai Electronics Manufacturing Co., Ltd.",
+        "TechWorld Distribution Inc."
+      ],
+      "destination": "US",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "27257b30-8bd",
+    "timestamp": "2026-03-12T15:15:27.755160+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00888",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "5153f067-d65",
+    "timestamp": "2026-03-12T15:14:42.101654+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "538baa83-a74",
+    "timestamp": "2026-03-12T15:14:42.094389+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "6b1d8cd8-e1c",
+    "timestamp": "2026-03-12T15:14:42.086533+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "4b40ff5a-0cc",
+    "timestamp": "2026-03-12T15:14:31.916512+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00756",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "67b3e6e5-f19",
+    "timestamp": "2026-03-12T15:10:27.962898+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00507",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "b5f8e638-7fc",
+    "timestamp": "2026-03-12T15:07:24.350927+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "7cf2928b-0ab",
+    "timestamp": "2026-03-12T15:07:24.337115+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2124a765-1f3",
+    "timestamp": "2026-03-12T15:07:24.313965+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "bf0a9fd2-fab",
+    "timestamp": "2026-03-12T15:07:12.278242+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00507",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "06b0d7b3-d52",
+    "timestamp": "2026-03-12T14:48:24.098431+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2ccd2594-c40",
+    "timestamp": "2026-03-12T14:48:24.087993+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "29fa15bd-a27",
+    "timestamp": "2026-03-12T14:48:24.078101+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "f91e9ffd-b42",
+    "timestamp": "2026-03-12T14:48:24.067370+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "f74275fc-0c4",
+    "timestamp": "2026-03-12T14:48:24.002609+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ab63333c-356",
+    "timestamp": "2026-03-12T14:48:23.995531+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "f3bb3efd-88e",
+    "timestamp": "2026-03-12T14:47:03.956284+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "2 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00478",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "6aa044ca-f60",
+    "timestamp": "2026-03-12T14:47:03.940937+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00119",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "45da945c-ee0",
+    "timestamp": "2026-03-12T14:39:56.748355+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Bavaria Precision Engineering GmbH",
+        "AutoParts Global Ltd."
+      ],
+      "destination": "GB",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "8c63a82b-829",
+    "timestamp": "2026-03-12T14:39:20.160966+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "dde14375-c0b",
+    "timestamp": "2026-03-12T14:39:20.149921+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "b46687ec-74e",
+    "timestamp": "2026-03-12T14:39:20.143996+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "f36ff78d-8f9",
+    "timestamp": "2026-03-12T14:39:05.182864+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00686",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "dfe618f1-3a7",
+    "timestamp": "2026-03-12T08:15:06.877515+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Bavaria Precision Engineering GmbH",
+        "AutoParts Global Ltd."
+      ],
+      "destination": "GB",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "3cd76634-76f",
+    "timestamp": "2026-03-12T08:12:28.242647+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "19d52ba8-ad1",
+    "timestamp": "2026-03-12T08:12:28.213702+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "9e8d6923-098",
+    "timestamp": "2026-03-12T08:12:28.198480+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "1726acd7-cb0",
+    "timestamp": "2026-03-12T08:11:42.060603+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00662",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "99b04df0-af7",
+    "timestamp": "2026-03-11T15:04:54.122156+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Bavaria Precision Engineering GmbH",
+        "AutoParts Global Ltd."
+      ],
+      "destination": "GB",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "a13e3f78-ce8",
+    "timestamp": "2026-03-11T15:04:26.691877+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ddc28a35-561",
+    "timestamp": "2026-03-11T15:04:26.683481+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "4728f4dd-189",
+    "timestamp": "2026-03-11T15:04:26.672450+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "10102d5e-b0c",
+    "timestamp": "2026-03-11T15:04:11.195979+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00474",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "199ece26-6c5",
+    "timestamp": "2026-03-11T04:04:09.316588+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Bavaria Precision Engineering GmbH",
+        "AutoParts Global Ltd.",
+        "Shanghai Electronics Manufacturing Co., Ltd.",
+        "TechWorld Distribution Inc."
+      ],
+      "destination": "GB",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "a6455176-885",
+    "timestamp": "2026-03-11T04:03:23.184541+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ac540e29-602",
+    "timestamp": "2026-03-11T04:03:22.891971+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ee0fa5b3-9f0",
+    "timestamp": "2026-03-11T04:03:22.865166+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "e039b539-6c5",
+    "timestamp": "2026-03-11T04:03:22.748348+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "162877a7-6ce",
+    "timestamp": "2026-03-11T04:03:22.625323+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "7f0aa909-6ad",
+    "timestamp": "2026-03-11T04:03:22.445107+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2421d61b-adf",
+    "timestamp": "2026-03-11T04:03:22.422790+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "b9c8610d-d8f",
+    "timestamp": "2026-03-11T04:03:22.404540+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2e72c3b8-009",
+    "timestamp": "2026-03-11T04:03:22.176532+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "3e8eb787-412",
+    "timestamp": "2026-03-11T04:02:41.189636+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00960",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "a1c9445f-9a5",
+    "timestamp": "2026-03-11T04:02:41.079530+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "2 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00461",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "6d6c4b55-753",
+    "timestamp": "2026-03-11T04:02:41.058770+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00461",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "54bf9b73-fd5",
+    "timestamp": "2026-03-11T03:59:54.045957+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00960",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "4640dde8-3aa",
+    "timestamp": "2026-03-11T03:59:17.322832+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00960",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "4cd3c892-df7",
+    "timestamp": "2026-03-11T03:54:07.471195+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Shanghai Electronics Manufacturing Co., Ltd.",
+        "TechWorld Distribution Inc."
+      ],
+      "destination": "US",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "1e9cb470-926",
+    "timestamp": "2026-03-11T03:53:31.849448+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "e5b40424-8b1",
+    "timestamp": "2026-03-11T03:53:31.756720+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "638b4365-d50",
+    "timestamp": "2026-03-11T03:53:31.644695+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "1b074057-30b",
+    "timestamp": "2026-03-11T03:53:14.947861+00:00",
+    "action": "document_uploaded_batch",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0,
+      "is_batch": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00960",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "32264d9a-e87",
+    "timestamp": "2026-03-11T02:12:44.879928+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "3dfbde9f-81e",
+    "timestamp": "2026-03-11T02:12:44.857516+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "84da2b36-7bb",
+    "timestamp": "2026-03-11T02:12:44.845380+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "6db97d57-748",
+    "timestamp": "2026-03-11T02:10:40.191008+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00327",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "0d49b87e-a22",
+    "timestamp": "2026-03-11T02:10:07.924844+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00327",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "0531b5f7-037",
+    "timestamp": "2026-03-11T02:09:23.699397+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "3 ITEM.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00739",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "124e74e3-c3d",
+    "timestamp": "2026-03-11T01:46:41.272415+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Shanghai Electronics Manufacturing Co., Ltd.",
+        "TechWorld Distribution Inc."
+      ],
+      "destination": "US",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "61f28fef-5c4",
+    "timestamp": "2026-03-11T01:45:57.858926+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "26af5885-f23",
+    "timestamp": "2026-03-11T01:45:57.839595+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "8758929a-9f0",
+    "timestamp": "2026-03-11T01:45:57.824071+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "0ee14e38-51d",
+    "timestamp": "2026-03-11T01:44:11.855112+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ce61fd0c-f76",
+    "timestamp": "2026-03-11T01:44:11.844966+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "USB-C Fast Charging Cables, 1.5m braided nylon",
+      "top_code": "8523.51",
+      "confidence": 69.14,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ca51f2ae-3fb",
+    "timestamp": "2026-03-11T01:44:11.833801+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "29b80fba-899",
+    "timestamp": "2026-03-11T01:43:39.659926+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "2 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00327",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "8c363a36-e58",
+    "timestamp": "2026-03-11T01:42:56.902285+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00739",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "f917e962-486",
+    "timestamp": "2026-03-11T01:42:33.422547+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "2 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00327",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "27d2bf7a-92f",
+    "timestamp": "2026-03-11T01:41:52.205682+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00739",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "67a7a610-f77",
+    "timestamp": "2026-03-11T01:41:21.073668+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "2 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00327",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "b2103343-b9b",
+    "timestamp": "2026-03-11T01:38:23.707567+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "1 ITEM CN.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00327",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "a46437d3-9e9",
+    "timestamp": "2026-03-11T01:16:33.223564+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "dubai 1.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00128",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "7a047294-b17",
+    "timestamp": "2026-03-11T01:16:09.671757+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "saudi.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00128",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "d209095c-679",
+    "timestamp": "2026-03-11T01:15:04.323863+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Bavaria Precision Engineering GmbH",
+        "AutoParts Global Ltd."
+      ],
+      "destination": "GB",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "08079835-d94",
+    "timestamp": "2026-03-11T01:13:59.533107+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "263627ba-fee",
+    "timestamp": "2026-03-11T01:13:59.503932+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "304234a7-24e",
+    "timestamp": "2026-03-11T01:13:59.488248+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ab2801a4-017",
+    "timestamp": "2026-03-11T01:13:33.218935+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "japan.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00128",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "7e17ce19-b8f",
+    "timestamp": "2026-03-11T01:04:40.551559+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Bavaria Precision Engineering GmbH",
+        "AutoParts Global Ltd."
+      ],
+      "destination": "GB",
+      "flagged": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "success"
+  },
+  {
+    "id": "8f7e1dd7-1ad",
+    "timestamp": "2026-03-11T01:03:27.676321+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "CNC-machined Aluminum Housing for electric motors",
+      "top_code": "7604.29",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "a5d08679-4f8",
+    "timestamp": "2026-03-11T01:03:27.649716+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Hydraulic Cylinder Assembly, double-acting, 50mm bore",
+      "top_code": "9999.99",
+      "confidence": 0.0,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "b708689d-b32",
+    "timestamp": "2026-03-11T01:03:27.630198+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "49cefcdf-dca",
+    "timestamp": "2026-03-11T01:03:01.373739+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "dubai2.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00128",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "ad07a70c-181",
+    "timestamp": "2026-03-11T00:42:29.737270+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "japan.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00212",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "a72e35c7-3df",
+    "timestamp": "2026-03-11T00:42:16.372446+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "9e02daa2-041",
+    "timestamp": "2026-03-11T00:42:16.358092+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "57dc2e5f-80f",
+    "timestamp": "2026-03-11T00:42:16.348222+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "859e8015-d24",
+    "timestamp": "2026-03-11T00:42:16.337770+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "1e14cc46-85d",
+    "timestamp": "2026-03-11T00:42:16.329909+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "87c1d835-eae",
+    "timestamp": "2026-03-11T00:41:14.700858+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "ab3d595f-1ef",
+    "timestamp": "2026-03-11T00:40:40.748209+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "fd97b5bc-be8",
+    "timestamp": "2026-03-11T00:40:40.739268+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "f8347f06-3a2",
+    "timestamp": "2026-03-11T00:40:40.732337+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "06a1d994-3ef",
+    "timestamp": "2026-03-11T00:40:40.721318+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "66dfd947-c47",
+    "timestamp": "2026-03-11T00:40:40.712336+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "78c22ba8-eeb",
+    "timestamp": "2026-03-11T00:40:15.721457+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "saudi.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00212",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "ca351029-f4c",
+    "timestamp": "2026-03-10T15:52:58.662087+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "IN",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "3e0bfc60-ec5",
+    "timestamp": "2026-03-10T15:52:47.205277+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "93925618-2fa",
+    "timestamp": "2026-03-10T15:05:45.631863+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "f9abe12c-a0d",
+    "timestamp": "2026-03-10T15:02:16.979163+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "RU",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "f1b9a7c4-47c",
+    "timestamp": "2026-03-10T15:02:16.740836+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "RU",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "0ea1e7d6-d4d",
+    "timestamp": "2026-03-10T15:02:16.608984+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "RU",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "7b79338a-da3",
+    "timestamp": "2026-03-10T11:34:50.063596+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "5fc1dd63-d2f",
+    "timestamp": "2026-03-10T11:33:32.554483+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "6edd93a0-c33",
+    "timestamp": "2026-03-10T11:33:32.533413+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "24a1d834-da5",
+    "timestamp": "2026-03-10T11:33:32.517111+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "7ed95ae5-91d",
+    "timestamp": "2026-03-10T11:33:32.495638+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "34c00cc4-492",
+    "timestamp": "2026-03-10T11:33:32.475809+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "99b85357-389",
+    "timestamp": "2026-03-10T11:33:08.404628+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "saudi.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00331",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "78adae22-52c",
+    "timestamp": "2026-03-10T11:32:28.022821+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "saudi.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00331",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "dc1f1fe6-079",
+    "timestamp": "2026-03-10T10:59:51.960509+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "3bd3ca54-dc1",
+    "timestamp": "2026-03-10T10:59:51.910828+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "05d25615-f94",
+    "timestamp": "2026-03-10T10:59:51.800279+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "dd7bf1a3-c88",
+    "timestamp": "2026-03-10T10:59:51.658785+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2009a4c1-811",
+    "timestamp": "2026-03-10T10:59:51.602181+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "b19f3a00-471",
+    "timestamp": "2026-03-10T07:37:43.305907+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2df22d93-6f1",
+    "timestamp": "2026-03-10T07:37:43.301684+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "cecc07af-389",
+    "timestamp": "2026-03-10T07:37:43.297235+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "a64492a1-8e7",
+    "timestamp": "2026-03-10T07:37:43.291960+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2c9e9ecf-485",
+    "timestamp": "2026-03-10T07:37:43.287969+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "3db530d4-7ac",
+    "timestamp": "2026-03-10T07:35:32.963352+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "saudi.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00915",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "311b422b-824",
+    "timestamp": "2026-03-09T07:12:37.686759+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "db0ca06e-968",
+    "timestamp": "2026-03-09T07:10:29.696297+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "saudi.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00240",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "622ff49c-275",
+    "timestamp": "2026-03-09T07:10:09.134097+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "saudi.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "German",
+      "items_count": 3,
+      "total_value": 39250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "RE-2026-00240",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "3d8a52dc-59e",
+    "timestamp": "2026-03-09T07:06:53.888494+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "japan.jpeg",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00443",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "036e5ca0-749",
+    "timestamp": "2026-03-09T06:59:00.229340+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "KP",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "04e8e495-e76",
+    "timestamp": "2026-03-09T06:58:28.048081+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "1ff4b91a-13a",
+    "timestamp": "2026-03-09T06:54:33.646889+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "IN",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "35a23059-0ea",
+    "timestamp": "2026-03-09T06:54:17.167843+00:00",
+    "action": "sanctions_screened",
+    "category": "sanctions",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "parties_screened": [
+        "Volkov Industries LLC",
+        "TechWorld Distribution Inc.",
+        "Al-Rashid Import Export",
+        "Global Shipping Corp.",
+        "Kim Sung-Ho"
+      ],
+      "destination": "RU",
+      "flagged": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "screening",
+    "status": "warning"
+  },
+  {
+    "id": "4431e4ee-7ff",
+    "timestamp": "2026-03-09T06:46:22.032670+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2523758a-9d3",
+    "timestamp": "2026-03-09T06:46:21.985571+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "f6694235-501",
+    "timestamp": "2026-03-09T06:46:21.967170+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "16f2f811-df9",
+    "timestamp": "2026-03-09T06:46:21.905353+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "abba2cdb-c06",
+    "timestamp": "2026-03-09T06:46:21.879841+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "053815e8-3b0",
+    "timestamp": "2026-03-09T06:30:12.914755+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "d70091ff-0f1",
+    "timestamp": "2026-03-09T06:30:12.908784+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "3cacab88-8d3",
+    "timestamp": "2026-03-09T06:30:12.798349+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "ed442827-197",
+    "timestamp": "2026-03-09T06:30:12.787721+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "fe28d2a7-3eb",
+    "timestamp": "2026-03-09T06:30:12.770535+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "1101a997-3aa",
+    "timestamp": "2026-03-09T06:14:06.102911+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Cotton T-shirts for men, printed, knitted",
+      "top_code": "6109.10",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "0c08587d-c0b",
+    "timestamp": "2026-03-09T06:14:06.057486+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Portable Power Bank 20000mAh with LED display",
+      "top_code": "8528.72",
+      "confidence": 56.94,
+      "needs_review": true
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "902797d3-3fc",
+    "timestamp": "2026-03-09T06:14:06.046488+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Arabica Green Coffee Beans, Single Origin",
+      "top_code": "0901.11",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "0a77f203-f49",
+    "timestamp": "2026-03-09T06:14:06.037865+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Stainless Steel Hex Bolts M10x50, Grade A4-80",
+      "top_code": "7318.15",
+      "confidence": 92.49,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "2bce5676-9c0",
+    "timestamp": "2026-03-09T06:14:06.013324+00:00",
+    "action": "hs_classified",
+    "category": "classification",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "description": "Wireless Bluetooth Headphones, noise-cancelling, over-ear",
+      "top_code": "8517.12",
+      "confidence": 100.0,
+      "needs_review": false
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "",
+    "entity_type": "classification",
+    "status": "success"
+  },
+  {
+    "id": "159867b2-b0e",
+    "timestamp": "2026-03-09T06:07:02.509039+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "Screenshot 2026-03-07 225355.png",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00443",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "c3fca292-d8a",
+    "timestamp": "2026-03-07T17:25:39.358086+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "Screenshot 2026-03-07 225110.png",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00339",
+    "entity_type": "document",
+    "status": "success"
+  },
+  {
+    "id": "f9ae25ba-e50",
+    "timestamp": "2026-03-07T17:14:45.845315+00:00",
+    "action": "document_uploaded",
+    "category": "upload",
+    "user_email": "anonymous",
+    "user_name": "Anonymous",
+    "details": {
+      "filename": "german_invoice.pdf",
+      "document_type": "commercial_invoice",
+      "language": "Chinese",
+      "items_count": 3,
+      "total_value": 23250.0
+    },
+    "before_value": null,
+    "after_value": null,
+    "entity_id": "INV-2026-00339",
+    "entity_type": "document",
+    "status": "success"
+  }
+]

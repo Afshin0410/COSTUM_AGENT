@@ -1,0 +1,22 @@
+{
+  "last_updated": "2026-03-01",
+  "sources": ["OFAC-SDN", "EU-Consolidated", "UN-SecurityCouncil"],
+  "entities": [
+    {"name": "Northwind Trading Corp", "type": "entity", "source": "OFAC-SDN", "country": "KP", "aliases": ["Northwind TC", "NW Trading"]},
+    {"name": "Volkov Industries LLC", "type": "entity", "source": "EU-Consolidated", "country": "RU", "aliases": ["Volkov Ind", "VI LLC"]},
+    {"name": "Al-Rashid Import Export", "type": "entity", "source": "UN-SecurityCouncil", "country": "SY", "aliases": ["Al Rashid IE", "Rashid Trading"]},
+    {"name": "Darkstone Mineral Resources", "type": "entity", "source": "OFAC-SDN", "country": "IR", "aliases": ["Darkstone MR", "DMR Corp"]},
+    {"name": "Golden Dragon Holdings", "type": "entity", "source": "EU-Consolidated", "country": "MM", "aliases": ["GD Holdings", "Golden Dragon"]},
+    {"name": "Crimson Logistics International", "type": "entity", "source": "OFAC-SDN", "country": "CU", "aliases": ["Crimson Logistics", "CLI"]},
+    {"name": "Zenith Arms Manufacturing", "type": "entity", "source": "UN-SecurityCouncil", "country": "KP", "aliases": ["Zenith Arms", "ZAM"]},
+    {"name": "Ironclad Defense Systems", "type": "entity", "source": "EU-Consolidated", "country": "RU", "aliases": ["Ironclad DS", "IDS Corp"]},
+    {"name": "Petrov Alexei Sergeevich", "type": "individual", "source": "OFAC-SDN", "country": "RU", "aliases": ["Petrov A.S.", "Alexei Petrov"]},
+    {"name": "Kim Sung-Ho", "type": "individual", "source": "UN-SecurityCouncil", "country": "KP", "aliases": ["Kim S.H.", "Sung-Ho Kim"]},
+    {"name": "Hassan Al-Fayed", "type": "individual", "source": "OFAC-SDN", "country": "SY", "aliases": ["Al Fayed Hassan", "H. Al-Fayed"]},
+    {"name": "Oleg Deripanov", "type": "individual", "source": "EU-Consolidated", "country": "RU", "aliases": ["O. Deripanov", "Deripanov Oleg"]},
+    {"name": "Li Wei Chen", "type": "individual", "source": "OFAC-SDN", "country": "CN", "aliases": ["Li W. Chen", "Chen Li Wei"]},
+    {"name": "Maria Fernanda Gutierrez", "type": "individual", "source": "EU-Consolidated", "country": "VE", "aliases": ["M.F. Gutierrez", "Gutierrez Maria"]}
+  ],
+  "embargoed_destinations": ["KP", "IR", "SY", "CU", "SD", "SO"],
+  "restricted_destinations": ["RU", "BY", "VE", "MM", "ZW", "CD"]
+}
